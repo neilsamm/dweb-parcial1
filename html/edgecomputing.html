@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Edge Computing | Ciberseguridad UTP</title>
+    <link rel="stylesheet" href="../css/estilos.css">
+</head>
+<body>
+    <header>
+        <img src="../img/E&F.co.png" alt="Logo del sitio" class="logo">
+        <h1>E&F.CO</h1>
+        <nav>
+            <a href="index.html">Inicio</a>
+            <a href="edgecomputing.html" class="activo">Edge Computing</a>
+            <a href="fogcomputing.html">Fog Computing</a>
+            <a href="informacion.html">Informacion</a>
+            <a href="contacto.html">Contacto</a>
+        </nav>
+    </header>
+
+    <main>
+        <article class="contenido-principal">
+            <h2>Edge Computing</h2>
+            <p> </p>
+
+            <section>
+                <h3>Definición</h3>
+                <p>El Edge Computing es una arquitectura de tecnología de información distribuida que acerca el procesamiento y almacenamiento de datos a la ubicación donde se generan, como sensores IoT, dispositivos móviles y maquinaria industrial. Es un cambio fundamental que busca mover la inteligencia de la red desde el núcleo hasta la periferia. se establece como un modelo descentralizado que procesa los datos en el extremo de la red, minimizando drásticamente el tiempo que tarda la información en llegar a un centro de datos o a la nube. Su objetivo principal no es solo reducir la latencia y permitir la toma de decisiones en tiempo real, sino también gestionar el volumen masivo de datos generados por el Internet de las Cosas sin congestionar la infraestructura central. Esta capacidad de procesamiento local permite que las aplicaciones críticas respondan instantáneamente, sin depender de la conectividad constante a Internet.</p>
+            </section>
+            
+            <section class="caracteristicas-listas">
+                <h3>Características</h3>
+                <ul>
+                    <li>Baja Latencia: El procesamiento ocurre muy cerca de la fuente de datos, siendo crucial para cualquier sistema que requiera respuestas en milisegundos, desde la detección de intrusiones físicas hasta el control de sistemas industriales críticos.</li>
+                    <li>Procesamiento Distribuido: Los datos se procesan localmente, lo que implica que la arquitectura es inherentemente granular. Esta distribución es eficiente, pero requiere una gestión de hardware y software altamente organizada para asegurar la uniformidad en las operaciones.</li>
+                    <li>Resiliencia Local: Los dispositivos pueden operar y realizar sus funciones principales incluso con conectividad intermitente o limitada a la nube. Esta autonomía, si bien es una ventaja operativa, añade el desafío de cómo centralizar la auditoría de seguridad y los registros de incidentes.</li>
+                    <li>Seguridad Perimetral: El Edge permite analizar, filtrar y anonimizar datos sensibles localmente. Esta es una ventaja significativa para el cumplimiento de normativas de privacidad como el GDPR, ya que reduce la cantidad de información personal que sale del perímetro físico del usuario.</li>
+                </ul>
+            </section>
+            
+            <section>
+                <h3>Ventajas y Desventajas</h3>
+                <div class="columnas-ventajas">
+                    <aside>
+                        <h4>Ventajas</h4>
+                        <ul>
+                            <li>Ciberseguridad Reforzada: Los datos sensibles pueden ser anonimizados o cifrados localmente antes de enviarse a la nube. Esto reduce drásticamente la exposición a ataques de red dirigidos a la infraestructura central. Al procesar y almacenar datos solo el tiempo necesario en el borde, se simplifican las obligaciones de cumplimiento normativo.</li>
+                            <li>Velocidad en respuesta a incidentes: La capacidad de tomar decisiones en el borde es fundamental en la seguridad. Un sistema Edge puede detectar una anomalía o un patrón de ataque y emitir una contramedida en tiempo real, sin esperar la aprobación de la nube, minimizando el daño potencial..</li>
+                            <li>Ahorro de Ancho de Banda: Al filtrar grandes volúmenes de datos innecesarios, se reduce el tráfico de red, haciendo que los sistemas sean menos susceptibles a ataques de Denegación de Servicio Distribuido (DDoS) a nivel de red central.</li>
+                        </ul>
+                    </aside>
+                    <aside>
+                        <h4>Desventajas</h4>
+                        <ul>
+                            <li>Seguridad Fragmentada y Múltiples Puntos de Ataque: La descentralización multiplica los puntos de ataque que deben ser securizados individualmente. Esto incluye la gestión de credenciales, el control de acceso a la red y el aseguramiento del firmware en miles de dispositivos que pueden ser de diferentes proveedores. Un fallo de seguridad en un solo nodo puede comprometer la integridad de toda la red.</li>
+                            <li>Gestión de Parches y Configuraciones: Administrar una infraestructura distribuida y heterogénea con miles de dispositivos es intrínsecamente más difícil que mantener un centro de datos central. El ciclo de vida de los parches, las actualizaciones de seguridad y las configuraciones correctas requiere una estrategia de automatización robusta y continua.</li>
+                            <li>Costo de Implementación y Mantenimiento: La inversión inicial en hardware robusto, resistente a condiciones ambientales adversas, y la necesidad de personal de mantenimiento local o distribuido pueden generar un costo inicial y operativo significativo.</li>
+                        </ul>
+                    </aside>
+                </div>
+            </section>
+
+            <section>
+                <h3>Aplicaciones Clave</h3>
+                <ol>
+                    <li>Vehículos Autónomos: El Edge es vital. Los vehículos deben procesar datos de sensores (Lidar, Cámaras) en milisegundos para evitar colisiones. La seguridad aquí se centra en garantizar la integridad del firmware y evitar la manipulación externa de los datos de los sensores.</li>
+                    <li>Fábricas Inteligentes :  El análisis en tiempo real de fallas en la maquinaria permite detener procesos o emitir alertas inmediatas. El Edge aquí protege los Sistemas de Control Industrial (ICS), aislándolos de la red corporativa más amplia y reduciendo el riesgo de ransomware o ataques de malware a la producción.</li>
+                    <li>Monitoreo Médico Remoto:El procesamiento rápido de datos de pacientes en telemedicina permite alertas críticas. La seguridad se enfoca en la privacidad (anonimización) de los datos del paciente antes de que cualquier información sensible abandone el dispositivo local, asegurando el cumplimiento de leyes como HIPAA.</li>
+                </ol>
+            </section>
+
+        </article>
+    </main>
+
+    <footer>
+        <p>&copy; 2025 E&F.co. Todos los derechos reservados.</p>
+        <div class="redes-sociales">
+            <a href="https://www.facebook.com" target="_blank">
+                <img src="../img/facebook.png" alt="" style="width:30px; height:30px; vertical-align:middle;">
+            </a> 
+            <a href="https://www.instagram.com" target="_blank">
+                <img src="../img/instagram.jpg" alt="" style="width:30px; height:30px; vertical-align:middle;">
+            </a>
+        </div>
+    </footer>
+</body>
+</html>

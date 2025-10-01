@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fog Computing | Ciberseguridad UTP</title>
+    <link rel="stylesheet" href="../css/estilos.css">
+</head>
+<body>
+    <header>
+        <img src="../img/E&F.co.png" alt="Logo del sitio" class="logo">
+        <h1>E&F.CO</h1>
+        <nav>
+            <a href="index.html">Inicio</a>
+            <a href="edgecomputing.html">Edge Computing</a>
+            <a href="fogcomputing.html" class="activo">Fog Computing</a>
+            <a href="informacion.html">Informacion</a>
+            <a href="contacto.html">Contacto</a>
+        </nav>
+    </header>
+
+    <main>
+        <article class="contenido-principal">
+            <h2>Fog Computing</h2>
+            <p> </p>
+
+            <section>
+                <h3>Definición</h3>
+                <p>El Fog Computing es una capa de infraestructura informática descentralizada que actúa como mediadora entre el Edge y el Cloud. Esta arquitectura permite un procesamiento de datos más robusto que el Edge, pero más cercano a la acción de la Nube, posicionándose como un componente vital para el Internet de las Cosas. Utiliza dispositivos de red intermedios, como routers potentes o gateways, para realizar procesamiento, análisis y almacenamiento de datos localmente antes de enviar solo los datos relevantes a la nube central. Es la "niebla" que está cerca del "suelo" que serian los dispositivos.</p>
+            </section>
+
+            <section class="caracteristicas-listas">
+                <h3>Características</h3>
+                <ul>
+                    <li>Capas Múltiples de abstraccion: El Fog actúa como la capa de inteligencia de red que está justo encima del Edge. Esto permite una jerarquía clara: el Edge maneja la acción instantánea; el Fog maneja el análisis de contexto local; y el Cloud maneja el análisis a largo plazo y el almacenamiento masivo.</li>
+                    <li>Heterogeneidad de la red: La arquitectura Fog está diseñada para soportar una inmensa variedad de dispositivos, protocolos de comunicación y sistemas operativos que existen en el Edge. Los nodos de niebla actúan como traductores, asegurando que los datos de diferentes fuentes puedan ser consolidados y analizados de manera uniforme.</li>
+                    <li>Procesamiento Distribuido y agregacion: Utiliza nodos de alto rendimiento dispersos geográficamente. Esto no solo mejora el tiempo de respuesta, sino que permite a los sistemas agregar datos de múltiples fuentes Edge para obtener una visión más completa del entorno local, lo cual es imposible de lograr con un solo dispositivo Edge.</li>
+                    <li>Mayor Seguridad y Control: Al procesar y almacenar información en el entorno local o empresarial, el Fog permite un control de cumplimiento normativo más estricto, ya que los datos sensibles no viajan innecesariamente a través de redes públicas hacia la nube.</li>
+                </ul>
+            </section>
+            
+            <section>
+                <h3>Ventajas y Desventajas</h3>
+                <div class="columnas-ventajas">
+                    <aside>
+                        <h4>Ventajas</h4>
+                        <ul>
+                            <li>Mejor Latencia que la Nube: El Fog se convierte en un punto ideal para implementar sistemas de filtrado de paquetes y detección de intrusiones (IDS). Puede detectar y mitigar amenazas cibernéticas a nivel local antes de que el ataque logre llegar a la infraestructura más crítica del Cloud, actuando como una "pre-muralla" de defensa.</li>
+                            <li>Uso sin Conexión: Si la conectividad a la nube central se pierde, los nodos de niebla pueden continuar operando de forma autónoma, procesando datos, ejecutando funciones de seguridad esenciales como autenticación o cifrado y almacenando datos temporalmente hasta que se restablezca la conexión.</li>
+                            <li>Ahorro de Costos: Al filtrar el "ruido" y los datos redundantes generados por el Edge, el Fog garantiza que solo la información valiosa se envíe a la nube. Esto reduce drásticamente los costos de ancho de banda y el costo asociado al almacenamiento y procesamiento masivo en centros de datos remotos.</li>
+                        </ul>
+                    </aside>
+                    <aside>
+                        <h4>Desventajas</h4>
+                        <ul>
+                            <li>Mantenimiento Exigente: El mantenimiento es complejo debido a la gran cantidad de nodos dispersos y heterogéneos. La actualización de firmware y software de seguridad debe ser automatizada y coordinada, ya que cualquier inconsistencia puede dejar una puerta abierta a los atacantes.</li>
+                            <li>Vulnerabilidad Aumentada: Cada nodo de niebla es un punto de entrada potencial. A diferencia del Cloud que está altamente fortificado, los nodos Fog pueden ser más accesibles físicamente. Además, un ataque exitoso a un nodo Fog puede comprometer la confianza y la autenticación que ese nodo gestiona para todos los dispositivos Edge conectados a él.</li>
+                            <li>Inversión en Equipos: La implementación requiere una inversión en hardware intermedio más robusto que los simples sensores Edge. Además, la integración de diferentes tecnologías de Edge, Fog y Cloud requiere especialistas en networking y seguridad que puedan diseñar una arquitectura de red fluida y segura.</li>
+                        </ul>
+                    </aside>
+                </div>
+            </section>
+
+            <section>
+                <h3>Aplicaciones Clave</h3>
+                <ol>
+                    <li>Ciudades Inteligentes: El Fog permite la gestión de tráfico en tiempo real. Los nodos de niebla procesan datos de semáforos, cámaras y sensores para ajustar señales de tráfico inmediatamente. Desde una perspectiva de seguridad, el Fog puede anonimizar flujos de video y detectar patrones de movimiento sospechosos de manera local, protegiendo la privacidad ciudadana.</li>
+                    <li>Redes Eléctricas Inteligentes: El monitoreo y la respuesta rápida a fallas o intrusiones en la red eléctrica local son críticos. Los nodos Fog aseguran la integridad de los datos de control y pueden aislar rápidamente una sección de la red para prevenir un blackout o un ataque a la infraestructura crítica.</li>
+                    <li>Seguridad/Videovigilancia: El Fog realiza el análisis local de video para identificar anomalías o rostros específicos y activar alarmas sin enviar todo el flujo de video a la nube. Esto reduce la latencia de respuesta y, crucialmente, limita la exposición de grabaciones sensibles, manteniendo la evidencia dentro del perímetro de la compañía.</li>
+                </ol>
+            </section>
+
+        </article>
+    </main>
+
+    <footer>
+        <p>&copy; 2025 E&F.co. Todos los derechos reservados.</p>
+        <div class="redes-sociales">
+            <a href="https://www.facebook.com" target="_blank">
+                <img src="../img/facebook.png" alt="" style="width:30px; height:30px; vertical-align:middle;">
+            </a> 
+            <a href="https://www.instagram.com" target="_blank">
+                <img src="../img/instagram.jpg" alt="" style="width:30px; height:30px; vertical-align:middle;">
+            </a>
+        </div>
+    </footer>
+</body>
+</html>

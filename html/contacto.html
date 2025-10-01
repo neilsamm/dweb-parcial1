@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contacto - E&F.CO</title>
+    <link rel="stylesheet" href="../css/estilos.css">
+</head>
+<body>
+    <header>
+        <img src="../img/E&F.co.png" alt="Logo del sitio" class="logo">
+        <h1>E&F.CO</h1>
+        <nav>
+            <a href="index.html">Inicio</a>
+            <a href="edgecomputing.html" class="activo">Edge Computing</a>
+            <a href="fogcomputing.html">Fog Computing</a>
+            <a href="Informacion.html">Información</a>
+            <a href="contacto.html">Contacto</a>
+        </nav>
+    </header>
+
+    <main style="display: block; max-width: 800px; margin: 20px auto;">
+        <section id="contacto" style="display: block; max-width: 800px; margin: 20px auto;">
+            <h2>Formulario de Contacto</h2>
+            <p>Contáctanos para preguntas o sugerencias.</p>
+            
+            <form action="#" method="POST" class="formulario-contacto">
+                <label for="nombre">Nombre:</label>
+                <input type="text" id="nombre" name="nombre" required>
+
+                <label for="email">Correo Electrónico:</label>
+                <input type="email" id="email" name="email" required>
+
+                <label for="asunto">Asunto:</label>
+                <input type="text" id="asunto" name="asunto" required>
+
+                <label for="mensaje">Mensaje:</label>
+                <textarea id="mensaje" name="mensaje" rows="6" required></textarea>
+
+                <button type="submit">Enviar Mensaje</button>
+            </form>
+            
+            <aside class="informacion-adicional" style="margin-top: 20px; border-left: none; border-top: 3px solid var(--color-acento);">
+                <h4>Información de Contacto</h4>
+                <p>Dirección: UTP.</p>
+                <p>Teléfono: 6366-0948</p>
+            </aside>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2025 E&F.co. Todos los derechos reservados.</p>
+        <div class="redes-sociales">
+            <a href="https://www.facebook.com/" target="_blank">
+                <img src="../img/facebook.png" alt="" style="width:30px; height:30px; vertical-align:middle;">
+            </a>
+            
+            <a href="https://www.instagram.com/" target="_blank">
+                <img src="../img/instagram.jpg" alt="" style="width:30px; height:30px; vertical-align:middle;">
+            </a>
+        </div>
+    </footer>
+</body>
+</html>
